@@ -1,11 +1,11 @@
 ---
 created: 2026-12-24T04:42:41+08:00
-modified: 2026-12-24T04:45:22+08:00
+modified: 2026-12-24T04:46:35+08:00
 ---
 
 # non linear editing.
 
-Context management, context relating, graph relating, folding, abstraction, create abstraction, learn from existing user interfaces, GUI interfaces.Try to derive alternatives in text form. try to learn everything built by GUI in text, because we are not so advanced in text interface, but LLMs need it. Obviously you can Realize everything.  stuff, obviously you can find rarest, but the most thing you need. you know, you know more than I.
+Context management, context relating, graph relating, folding, abstraction, create abstraction, learn from existing user interfaces, GUI interfaces.Try to derive alternatives in text form. try to learn everything built by GUI in text, because we are not so advanced in text interface, but LLMs need it. Obviously you can Realize everything.  stuff, obviously you can find rarest, but the most thing you need. you know, you know more than I. If you can emulate the human brain cognition process in some form, you know, some dynamic changing, then maybe something could actually be different, you know, both the environment and the internal structures to work in unison to solve more advanced tasks.
 
 Scaling Long-Horizon Agent via Context Folding
 https://arxiv.org/abs/2510.11967
