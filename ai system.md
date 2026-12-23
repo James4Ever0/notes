@@ -1,11 +1,14 @@
 ---
 created: 2026-12-24T02:28:42+08:00
-modified: 2026-12-24T02:29:03+08:00
+modified: 2026-12-24T02:32:29+08:00
 ---
 
 # ai system
 
 BV1WTUrz8E1i
+
+video editing is kind of like reality commenting and arrangement but for real it could be much more sensible and versatile than just video. it could be mind flow notes or knowledge base or intent task tracking and idea tracking. could be personal system
+
 
 这一年我烧掉了超过 1000 亿 Token，把视频生产、硬件驱动、跨端工作台、个人记忆库到私人审片链路全部从零重写了一遍。这期视频毫无保留分享我是如何搭建这套大概率永远不会过时的个人 AI 系统，以及踩过的所有真金白银的坑。
 
